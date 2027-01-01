@@ -9,7 +9,7 @@ mini-projects/
 ├── library-management-system/
 ├── cli-to-do-list/
 ├── cli-expense-tracker/
-└── ...
+└── numpy-image-ops/
 ```
 
 Each project is independent and includes its own source code, documentation, and setup instructions.
@@ -23,26 +23,24 @@ Each project is independent and includes its own source code, documentation, and
 
 ## Current Projects
 
-| Project                   | Description                                                         |
-| ------------------------- | ------------------------------------------------------------------- |
+| Project | Description |
+| --- | --- |
 | Library Management System | Command-line application for managing books and library operations. |
-| CLI To-Do List            | Terminal-based task management application.                         |
-| CLI Expense Tracker       | Command-line expense tracking application.                          |
+| CLI To-Do List | Terminal-based task management application. |
+| CLI Expense Tracker | Command-line expense tracking application. |
+| NumPy Image Ops | Image operations (crop, flip, grayscale) implemented directly with NumPy arrays. *(in progress)* |
 
 More projects will be added over time.
 
 ## Technologies
 
-Projects in this repository may use different technologies depending on their purpose, including:
+Projects in this repository currently use:
 
 * Python
-* Java
-* C++
-* JavaScript/TypeScript
-* SQL
+* NumPy
 * Git
 
-Future additions may include:
+Areas I am learning toward, and plan to add projects in:
 
 * Machine Learning
 * Natural Language Processing (NLP)
